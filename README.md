@@ -36,6 +36,7 @@ Switch to drawing mode from design mode
 ![image](https://user-images.githubusercontent.com/113594316/199412055-fa1f658d-65f4-42c2-9c3c-78c93512e905.png)
 
 ## OUTPUT
+<img width="2482" height="1755" alt="EX  5 2 Drawing_page-0001" src="https://github.com/user-attachments/assets/02a0f1d7-5105-4c5a-8ed6-c1e147f2299c" />
 
 
 ## RESULT:
